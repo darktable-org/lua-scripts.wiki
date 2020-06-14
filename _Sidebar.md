@@ -41,7 +41,7 @@
   - [sanitize_lua](https://github.com/darktable-org/lua-scripts/wiki/sanitize_lua)
   - [strip_accents](https://github.com/darktable-org/lua-scripts/wiki/strip_accents)
   - [urlencode](https://github.com/darktable-org/lua-scripts/wiki/urlencode)
-- dtutils.system
-  - external_command
-  - launch_default_app
-  - windows_command
+- [dtutils.system](https://github.com/darktable-org/lua-scripts/wiki/system)
+  - [external_command](https://github.com/darktable-org/lua-scripts/wiki/external_command)
+  - [launch_default_app](https://github.com/darktable-org/lua-scripts/wiki/launch_default_app)
+  - [windows_command](https://github.com/darktable-org/lua-scripts/wiki/windows_command)
