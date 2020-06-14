@@ -10,7 +10,7 @@
   - [new_tracepoint](https://github.com/darktable-org/lua-scripts/wiki/new_tracepoint)
   - [terse_dump](https://github.com/darktable-org/lua-scripts/wiki/terse_dump)
   - [tracepoint](https://github.com/darktable-org/lua-scripts/wiki/tracepoint)
-- [dtutils.file(https://github.com/darktable-org/lua-scripts/wiki/file)
+- [dtutils.file](https://github.com/darktable-org/lua-scripts/wiki/file)
   - [check_if_bin_exists](https://github.com/darktable-org/lua-scripts/wiki/check_if_bin_exists)
   - [check_if_file_exists](https://github.com/darktable-org/lua-scripts/wiki/check_if_file_exists)
   - [chop_filetype](https://github.com/darktable-org/lua-scripts/wiki/chop_filetype)
