@@ -34,13 +34,13 @@
   - [engine](https://github.com/darktable-org/lua-scripts/wiki/engine)
   - [log_level](https://github.com/darktable-org/lua-scripts/wiki/log_level)
   - [msg](https://github.com/darktable-org/lua-scripts/wiki/msg)
-- dtutils.string
-  - escape_xml_characters
-  - is_not_sanitized
-  - sanitize
-  - sanitize_lua
-  - strip_accents
-  - urlencode
+- [dtutils.string](https://github.com/darktable-org/lua-scripts/wiki/string)
+  - [escape_xml_characters](https://github.com/darktable-org/lua-scripts/wiki/escape_xml_characters)
+  - [is_not_sanitized](https://github.com/darktable-org/lua-scripts/wiki/is_not_sanitized)
+  - [sanitize](https://github.com/darktable-org/lua-scripts/wiki/sanitize)
+  - [sanitize_lua](https://github.com/darktable-org/lua-scripts/wiki/sanitize_lua)
+  - [strip_accents](https://github.com/darktable-org/lua-scripts/wiki/strip_accents)
+  - [urlencode](https://github.com/darktable-org/lua-scripts/wiki/urlencode)
 - dtutils.system
   - external_command
   - launch_default_app
