@@ -5,11 +5,11 @@
   - [join](https://github.com/darktable-org/lua-scripts/join)
   - [spairs](https://github.com/darktable-org/lua-scripts/spairs)
   - [split](https://github.com/darktable-org/lua-scripts/split)
-- dtutil.debug
-  - dprint
-  - new_tracepoint
-  - terse_dump
-  - tracepoint
+- [dtutil.debug](https://github.com/darktable-org/lua-scripts/debug)
+  - [dprint](https://github.com/darktable-org/lua-scripts/dprint)
+  - [new_tracepoint](https://github.com/darktable-org/lua-scripts/new_tracepoint)
+  - [terse_dump](https://github.com/darktable-org/lua-scripts/terse_dump)
+  - [tracepoint](https://github.com/darktable-org/lua-scripts/tracepoint)
 - dtutils.file
   - check_if_bin_exists
   - check_if_file_exists
