@@ -18,8 +18,14 @@ local result = ds.escape_xml_characters(str)
 ## DESCRIPTION
 
 **escape_xml_characters** provides the escape sequences for
-"&", '"', "'", "<", and ">" with the corresponding "&amp;",
-"&quot;", "&apos;", "&lt;", and "&gt;".
+```
+"&", '"', "'", "<", and ">" 
+```
+with the corresponding 
+```
+"&amp;","&quot;", "&apos;", "&lt;", and "&gt;"
+```
+.
 
 ## RETURN VALUE
 
