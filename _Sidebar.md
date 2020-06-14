@@ -1,34 +1,34 @@
-[Libraries](https://github.com/darktable-org/lua-scripts/libraries)
-- [dtutils](https://github.com/darktable-org/lua-scripts/dtutils)
-  - [check_min_api_version](https://github.com/darktable-org/lua-scripts/check_main_api_version)
-  - [check_os](https://github.com/darktable-org/lua-scripts/check_os)
-  - [join](https://github.com/darktable-org/lua-scripts/join)
-  - [spairs](https://github.com/darktable-org/lua-scripts/spairs)
-  - [split](https://github.com/darktable-org/lua-scripts/split)
-- [dtutil.debug](https://github.com/darktable-org/lua-scripts/debug)
-  - [dprint](https://github.com/darktable-org/lua-scripts/dprint)
-  - [new_tracepoint](https://github.com/darktable-org/lua-scripts/new_tracepoint)
-  - [terse_dump](https://github.com/darktable-org/lua-scripts/terse_dump)
-  - [tracepoint](https://github.com/darktable-org/lua-scripts/tracepoint)
-- dtutils.file
-  - check_if_bin_exists
-  - check_if_file_exists
-  - chop_filetype
-  - create_unique_filename
-  - executable_path_widget
-  - file_copy
-  - file_move
-  - filename_increment
-  - get_basename
-  - get_executable_path_preference
-  - get_filename
-  - get_filetype
-  - get_path
-  - mkdir
-  - rmdir
-  - sanitize_filename
-  - set_executable_path_preference
-  - split_filepath
+[Libraries](https://github.com/darktable-org/lua-scripts/wiki/libraries)
+- [dtutils](https://github.com/darktable-org/lua-scripts/wiki/dtutils)
+  - [check_min_api_version](https://github.com/darktable-org/lua-scripts/wiki/check_main_api_version)
+  - [check_os](https://github.com/darktable-org/lua-scripts/wiki/check_os)
+  - [join](https://github.com/darktable-org/lua-scripts/wiki/join)
+  - [spairs](https://github.com/darktable-org/lua-scripts/wiki/spairs)
+  - [split](https://github.com/darktable-org/lua-scripts/wiki/split)
+- [dtutil.debug](https://github.com/darktable-org/lua-scripts/wiki/debug)
+  - [dprint](https://github.com/darktable-org/lua-scripts/wiki/dprint)
+  - [new_tracepoint](https://github.com/darktable-org/lua-scripts/wiki/new_tracepoint)
+  - [terse_dump](https://github.com/darktable-org/lua-scripts/wiki/terse_dump)
+  - [tracepoint](https://github.com/darktable-org/lua-scripts/wiki/tracepoint)
+- [dtutils.file(https://github.com/darktable-org/lua-scripts/wiki/file)
+  - [check_if_bin_exists](https://github.com/darktable-org/lua-scripts/wiki/check_if_bin_exists)
+  - [check_if_file_exists](https://github.com/darktable-org/lua-scripts/wiki/check_if_file_exists)
+  - [chop_filetype](https://github.com/darktable-org/lua-scripts/wiki/chop_filetype)
+  - [create_unique_filename](https://github.com/darktable-org/lua-scripts/wiki/create_unique_filename)
+  - [executable_path_widget](https://github.com/darktable-org/lua-scripts/wiki/executable_path_widget)
+  - [file_copy](https://github.com/darktable-org/lua-scripts/wiki/file_copy)
+  - [file_move](https://github.com/darktable-org/lua-scripts/wiki/file_move)
+  - [filename_increment](https://github.com/darktable-org/lua-scripts/wiki/filename_increment)
+  - [get_basename](https://github.com/darktable-org/lua-scripts/wiki/get_basename)
+  - [get_executable_path_preference](https://github.com/darktable-org/lua-scripts/wiki/get_executable_path_preference)
+  - [get_filename](https://github.com/darktable-org/lua-scripts/wiki/get_filename)
+  - [get_filetype](https://github.com/darktable-org/lua-scripts/wiki/get_filetype)
+  - [get_path](https://github.com/darktable-org/lua-scripts/wiki/get_path)
+  - [mkdir](https://github.com/darktable-org/lua-scripts/wiki/mkdir)
+  - [rmdir](https://github.com/darktable-org/lua-scripts/wiki/rmdir)
+  - [sanitize_filename](https://github.com/darktable-org/lua-scripts/wiki/sanitize_filename)
+  - [set_executable_path_preference](https://github.com/darktable-org/lua-scripts/wiki/set_executable_path_preference)
+  - [split_filepath](https://github.com/darktable-org/lua-scripts/wiki/split_filepath)
 - dtutils.log
   - caller
   - engine
