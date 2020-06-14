@@ -29,11 +29,11 @@
   - [sanitize_filename](https://github.com/darktable-org/lua-scripts/wiki/sanitize_filename)
   - [set_executable_path_preference](https://github.com/darktable-org/lua-scripts/wiki/set_executable_path_preference)
   - [split_filepath](https://github.com/darktable-org/lua-scripts/wiki/split_filepath)
-- dtutils.log
-  - caller
-  - engine
-  - log_level
-  - msg
+- [dtutils.log](https://github.com/darktable-org/lua-scripts/wiki/log)
+  - [caller](https://github.com/darktable-org/lua-scripts/wiki/caller)
+  - [engine](https://github.com/darktable-org/lua-scripts/wiki/engine)
+  - [log_level](https://github.com/darktable-org/lua-scripts/wiki/log_level)
+  - [msg](https://github.com/darktable-org/lua-scripts/wiki/msg)
 - dtutils.string
   - escape_xml_characters
   - is_not_sanitized
