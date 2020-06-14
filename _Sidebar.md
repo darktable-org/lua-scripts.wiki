@@ -6,42 +6,42 @@
   - [spairs](https://github.com/darktable-org/lua-scripts/spairs)
   - [split](https://github.com/darktable-org/lua-scripts/split)
 - dtutil.debug
-  -- dprint
-  -- new_tracepoint
-  -- terse_dump
-  -- tracepoint
+  - dprint
+  - new_tracepoint
+  - terse_dump
+  - tracepoint
 - dtutils.file
-  -- check_if_bin_exists
-  -- check_if_file_exists
-  -- chop_filetype
-  -- create_unique_filename
-  -- executable_path_widget
-  -- file_copy
-  -- file_move
-  -- filename_increment
-  -- get_basename
-  -- get_executable_path_preference
-  -- get_filename
-  -- get_filetype
-  -- get_path
-  -- mkdir
-  -- rmdir
-  -- sanitize_filename
-  -- set_executable_path_preference
-  -- split_filepath
+  - check_if_bin_exists
+  - check_if_file_exists
+  - chop_filetype
+  - create_unique_filename
+  - executable_path_widget
+  - file_copy
+  - file_move
+  - filename_increment
+  - get_basename
+  - get_executable_path_preference
+  - get_filename
+  - get_filetype
+  - get_path
+  - mkdir
+  - rmdir
+  - sanitize_filename
+  - set_executable_path_preference
+  - split_filepath
 - dtutils.log
-  -- caller
-  -- engine
-  -- log_level
-  -- msg
+  - caller
+  - engine
+  - log_level
+  - msg
 - dtutils.string
-  -- escape_xml_characters
-  -- is_not_sanitized
-  -- sanitize
-  -- sanitize_lua
-  -- strip_accents
-  -- urlencode
+  - escape_xml_characters
+  - is_not_sanitized
+  - sanitize
+  - sanitize_lua
+  - strip_accents
+  - urlencode
 - dtutils.system
-  -- external_command
-  -- launch_default_app
-  -- windows_command
+  - external_command
+  - launch_default_app
+  - windows_command
